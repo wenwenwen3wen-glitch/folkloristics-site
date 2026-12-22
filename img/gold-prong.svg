@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 76 146">
+<defs>
+  <linearGradient id="p" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fffbe7"/><stop offset=".12" stop-color="#f5dc96"/><stop offset=".3" stop-color="#c99a4a"/><stop offset=".5" stop-color="#7c5320"/><stop offset=".66" stop-color="#d2a755"/><stop offset=".84" stop-color="#f2d78f"/><stop offset="1" stop-color="#8f6228"/>
+  </linearGradient>
+  <linearGradient id="ph" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#3f2608"/><stop offset=".22" stop-color="#a47734"/><stop offset=".43" stop-color="#fff8dc"/><stop offset=".54" stop-color="#f0d186"/><stop offset=".77" stop-color="#9c6d2a"/><stop offset="1" stop-color="#3a2307"/>
+  </linearGradient>
+  <radialGradient id="pj" cx=".36" cy=".28" r=".78">
+    <stop offset="0" stop-color="#e7fff8"/><stop offset=".45" stop-color="#65b6ad"/><stop offset="1" stop-color="#073d3a"/>
+  </radialGradient>
+  <filter id="ps" x="-30%" y="-10%" width="160%" height="120%">
+    <feDropShadow dx="1.5" dy="2" stdDeviation="1.7" flood-color="#03101c" flood-opacity=".82"/>
+  </filter>
+</defs>
+<g filter="url(#ps)">
+  <!-- side spear wings -->
+  <path d="M36 82 C27 70 16 52 7 20 C19 36 29 48 36 56 C43 48 55 37 69 20 C60 53 47 72 38 82 Z" fill="url(#ph)" stroke="#3e2608" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M36 74 C28 62 19 46 13 32 M38 72 C45 58 55 43 63 32" fill="none" stroke="#fff6d3" stroke-width="1.2" opacity=".72"/>
+  <!-- central spear blade -->
+  <path d="M37 2 C42 20 45 38 44 56 C43 67 40 77 37 86 C34 76 32 67 31 56 C30 38 32 19 37 2 Z" fill="url(#ph)" stroke="#4b300c" stroke-width="1.4"/>
+  <path d="M37 8 V78" stroke="#fff5cc" stroke-width="1.6" opacity=".8"/>
+  <path d="M34 58 C34 68 36 77 37 84" fill="none" stroke="#5a3a11" stroke-width="1" opacity=".6"/>
+  <!-- three pagoda roofs / tiers -->
+  <g stroke="#402709" stroke-width="1.3" stroke-linejoin="round">
+    <path d="M14 96 C21 92 30 87 37 82 C44 87 54 92 62 96 L57 102 H18 Z" fill="url(#ph)"/>
+    <path d="M18 106 C25 102 31 98 37 94 C43 98 50 102 57 106 L52 112 H24 Z" fill="url(#p)"/>
+    <path d="M22 116 C28 112 33 108 37 105 C41 108 48 112 54 116 L50 122 H26 Z" fill="url(#ph)"/>
+  </g>
+  <path d="M16 96 C24 92 31 88 37 83 C43 88 52 92 60 96" fill="none" stroke="#fff8d5" stroke-width="1.2" opacity=".82"/>
+  <path d="M21 116 C27 112 33 108 37 105 C41 108 48 113 53 116" fill="none" stroke="#fff4c8" stroke-width="1" opacity=".72"/>
+  <!-- lotus petals around base -->
+  <g stroke="#46300e" stroke-width="1">
+    <path d="M37 134 C27 130 20 123 18 114 C25 118 32 122 37 128 Z" fill="url(#ph)"/>
+    <path d="M37 134 C47 130 55 123 58 114 C50 118 43 122 37 128 Z" fill="url(#p)"/>
+    <path d="M30 138 C22 136 15 131 12 124 C20 127 26 130 31 134 Z" fill="url(#p)"/>
+    <path d="M45 138 C52 136 60 131 63 124 C55 127 48 130 44 134 Z" fill="url(#ph)"/>
+    <path d="M37 141 C33 138 31 131 37 123 C43 131 41 138 37 141 Z" fill="url(#ph)"/>
+  </g>
+  <!-- jewel and small filigree curls -->
+  <circle cx="37" cy="132" r="5.2" fill="url(#pj)" stroke="#513310" stroke-width="1"/>
+  <circle cx="35.4" cy="130.3" r="1.4" fill="#fff" opacity=".8"/>
+  <g fill="none" stroke="url(#p)" stroke-width="2.4" stroke-linecap="round">
+    <path d="M21 126 C13 128 8 136 14 142 C19 147 26 143 25 138 C24 134 19 134 18 137"/>
+    <path d="M54 126 C62 128 68 136 61 142 C56 147 49 143 50 138 C51 134 56 134 57 137"/>
+    <path d="M27 88 C18 85 10 90 13 96 C15 100 20 99 20 96"/>
+    <path d="M49 88 C58 85 65 90 62 96 C60 100 55 99 55 96"/>
+  </g>
+  <!-- sharp highlight sparkles -->
+  <g fill="#fff8db">
+    <circle cx="36.5" cy="14" r="1.7"/><circle cx="9" cy="27" r="1.2"/><circle cx="67" cy="27" r="1.2"/><circle cx="37" cy="92" r="1.3"/>
+  </g>
+</g>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 240" preserveAspectRatio="none">
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fff3bd"/><stop offset=".16" stop-color="#e4bd68"/><stop offset=".38" stop-color="#9c6d29"/><stop offset=".56" stop-color="#f4d488"/><stop offset=".74" stop-color="#b68538"/><stop offset=".9" stop-color="#5d3b10"/><stop offset="1" stop-color="#d7ad58"/>
+  </linearGradient>
+  <linearGradient id="gh" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#4c300b"/><stop offset=".16" stop-color="#b5873a"/><stop offset=".38" stop-color="#fff1b2"/><stop offset=".56" stop-color="#c89b4b"/><stop offset=".8" stop-color="#76501d"/><stop offset="1" stop-color="#3f2608"/>
+  </linearGradient>
+  <radialGradient id="pearl" cx=".34" cy=".28" r=".8">
+    <stop offset="0" stop-color="#fffce8"/><stop offset=".45" stop-color="#edcc83"/><stop offset="1" stop-color="#6c4815"/>
+  </radialGradient>
+  <filter id="sh" x="-40%" y="-10%" width="180%" height="120%">
+    <feDropShadow dx="1.6" dy="2" stdDeviation="1.6" flood-color="#020812" flood-opacity=".8"/>
+  </filter>
+</defs>
+<g filter="url(#sh)">
+  <!-- side rails -->
+  <rect x="2" y="0" width="8" height="240" rx="4" fill="url(#gh)"/>
+  <rect x="54" y="0" width="8" height="240" rx="4" fill="url(#gh)"/>
+  <rect x="4.2" y="0" width="2" height="240" fill="#fff7d4" opacity=".55"/>
+  <rect x="56" y="0" width="1.4" height="240" fill="#fff7d4" opacity=".32"/>
+  <!-- beaded inner lines -->
+  <g fill="url(#pearl)">
+    <circle cx="7" cy="14" r="3.4"/><circle cx="57" cy="14" r="3.4"/><circle cx="7" cy="48" r="2.7"/><circle cx="57" cy="48" r="2.7"/><circle cx="7" cy="86" r="3"/><circle cx="57" cy="86" r="3"/><circle cx="7" cy="122" r="2.6"/><circle cx="57" cy="122" r="2.6"/><circle cx="7" cy="158" r="3"/><circle cx="57" cy="158" r="3"/><circle cx="7" cy="194" r="2.7"/><circle cx="57" cy="194" r="2.7"/><circle cx="7" cy="226" r="3.4"/><circle cx="57" cy="226" r="3.4"/>
+  </g>
+  <!-- trailing scroll vines -->
+  <g fill="none" stroke="url(#g)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M17 4 C37 16 26 31 15 38 C6 44 13 55 23 53 C34 51 36 63 24 68" stroke-width="3.4"/>
+    <path d="M46 4 C24 15 35 31 49 38 C59 44 51 55 41 53 C31 51 29 63 41 68" stroke-width="3.4"/>
+    <path d="M17 240 C37 228 26 213 15 206 C6 200 13 189 23 191 C34 193 36 181 24 176" stroke-width="3.4"/>
+    <path d="M46 240 C24 229 35 213 49 206 C59 200 51 189 41 191 C31 193 29 181 41 176" stroke-width="3.4"/>
+    <path d="M17 74 C8 82 11 96 21 100 C31 104 33 113 23 116" stroke-width="2.6"/>
+    <path d="M46 74 C55 82 52 96 42 100 C32 104 30 113 40 116" stroke-width="2.6"/>
+    <path d="M17 162 C8 170 11 184 21 188 C31 192 33 201 23 204" stroke-width="2.6"/>
+    <path d="M46 162 C55 170 52 184 42 188 C32 192 30 201 40 204" stroke-width="2.6"/>
+    <path d="M12 132 C21 126 28 129 28 138 C28 148 17 149 16 140 C15 134 21 132 24 136" stroke-width="2.6"/>
+    <path d="M51 132 C42 126 35 129 35 138 C35 148 46 149 47 140 C48 134 42 132 39 136" stroke-width="2.6"/>
+    <path d="M11 110 C20 115 29 110 27 101 C25 93 15 95 15 103" stroke-width="2.2"/>
+    <path d="M52 110 C43 115 34 110 36 101 C38 93 48 95 48 103" stroke-width="2.2"/>
+  </g>
+  <!-- coiling dragon body, sinuous S from top to bottom -->
+  <path d="M31 0 C55 27 10 51 30 81 C51 110 14 134 32 161 C52 188 10 212 31 240" fill="none" stroke="#3a2408" stroke-width="15" stroke-linecap="round"/>
+  <path d="M31 0 C55 27 10 51 30 81 C51 110 14 134 32 161 C52 188 10 212 31 240" fill="none" stroke="url(#g)" stroke-width="11.5" stroke-linecap="round"/>
+  <path d="M29 3 C50 27 9 51 28 80" fill="none" stroke="#fff0b3" stroke-width="2" opacity=".7" stroke-linecap="round"/>
+  <path d="M31 163 C50 188 10 212 29 237" fill="none" stroke="#fff0b3" stroke-width="1.8" opacity=".55" stroke-linecap="round"/>
+  <!-- dragon scales and spine -->
+  <g fill="none" stroke="#4c300a" stroke-width="1.2" opacity=".68" stroke-linecap="round">
+    <path d="M24 16 l4 -3 l4 3 l4 -3 l4 3"/><path d="M40 34 l4 -2 l3 3 l4 -2"/><path d="M19 47 l4 -2 l4 3 l4 -2"/><path d="M24 63 l4 -3 l4 3 l4 -3"/><path d="M35 95 l4 -2 l4 3 l4 -2"/><path d="M24 116 l4 -3 l4 3 l4 -3"/><path d="M20 166 l4 -2 l4 3 l4 -2"/><path d="M34 178 l4 -3 l4 3 l4 -3"/><path d="M21 207 l4 -2 l4 3 l4 -2"/><path d="M24 223 l4 -3 l4 3 l4 -3"/>
+  </g>
+  <!-- dragon head, whiskers and horns near the middle -->
+  <g transform="translate(32 108)">
+    <path d="M-11 -9 C-4 -19 9 -15 12 -4 C15 7 6 15 -4 12 C-13 10 -17 0 -11 -9 Z" fill="url(#g)" stroke="#3e2708" stroke-width="1.4"/>
+    <path d="M-6 -8 C-12 -18 -15 -26 -11 -35 M2 -9 C2 -21 8 -29 14 -34" fill="none" stroke="url(#gh)" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="-3" cy="-3" r="2.6" fill="#1a1206"/><circle cx="-3.7" cy="-3.6" r="0.8" fill="#fff7d6"/>
+    <path d="M1 4 C6 5 9 8 11 12 M-4 6 C-8 8 -11 11 -13 15 M-10 2 C-16 3 -22 1 -27 -3 M6 0 C12 -1 18 -5 21 -10" fill="none" stroke="url(#g)" stroke-width="2" stroke-linecap="round"/>
+    <path d="M-18 7 C-24 14 -22 21 -16 22 C-11 23 -8 17 -12 13 C-15 10 -18 12 -18 15" fill="none" stroke="url(#g)" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M17 -4 C25 -5 31 -1 31 5 C30 12 23 13 20 9 C17 6 19 2 23 3" fill="none" stroke="url(#g)" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <!-- cloud heads -->
+  <g fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="round">
+    <path d="M13 0 C22 5 35 5 45 0"/>
+    <path d="M13 134 C22 140 41 140 51 134"/>
+    <path d="M16 228 C24 222 38 222 48 228"/>
+  </g>
+  <!-- carved studs -->
+  <g fill="url(#pearl)" stroke="#4d300d" stroke-width=".6">
+    <circle cx="32" cy="18" r="2.8"/><circle cx="15" cy="26" r="2"/><circle cx="49" cy="34" r="2.2"/><circle cx="18" cy="60" r="2.1"/><circle cx="48" cy="62" r="2"/><circle cx="32" cy="144" r="2.6"/><circle cx="16" cy="174" r="2.1"/><circle cx="48" cy="182" r="2.2"/><circle cx="31" cy="216" r="2.8"/>
+  </g>
+  <!-- top/bottom crowns -->
+  <rect x="0" y="0" width="64" height="9" rx="4" fill="url(#gh)"/>
+  <rect x="0" y="231" width="64" height="9" rx="4" fill="url(#gh)"/>
+  <path d="M5 3 H59" fill="none" stroke="#fff4cf" stroke-width="1.2" opacity=".65"/>
+</g>
+</svg>
