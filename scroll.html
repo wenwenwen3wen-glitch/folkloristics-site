@@ -1473,10 +1473,7 @@
 <body>
 <!-- 背景视频：Bilibili @江南区第一深情《蓝绿蓝金鎏金山水中国风舞台背景古风背景素材》（原素材：VJ师；教学示意） -->
 <div class="bgwrap" aria-hidden="true">
-  <video autoplay muted loop playsinline preload="auto" poster="media/backgrounds/bluegold-landscape-poster.jpg">
-    <source src="media/backgrounds/bluegold-landscape.mp4" type="video/mp4" />
-  </video>
-</div>
+  </div>
 <canvas id="bg" aria-hidden="true"></canvas>
 
 <div class="page">
@@ -1868,8 +1865,8 @@
     let text;
     if (!opened) text = hoverOK ? '移入卷轴 · 展开目录' : '轻触卷轴 · 展开目录';
     else if (opening) text = '金轴轻启 · 目录舒展中…';
-    else if (active >= 0) text = hoverOK ? '点击任意处 · 进入这一页' : '再点任意处 · 进入这一页';
-    else text = hoverOK ? '移入一栏 · 展开内容' : '轻触一栏 · 展开内容';
+    else if (active >= 0) text = hoverOK ? '点击任意处 · 进入这一页' : '轻触任意处 · 进入这一页';
+    else text = hoverOK ? '移入一栏 · 展开内容' : '轻触一栏 · 进入这一页';
     hint.textContent = text;
     hint.classList.toggle('on', opening || active >= 0);
   }
@@ -1992,7 +1989,15 @@
       closeActive();
       return;
     }
-    // 第一次点开（触屏）先展开内容；悬停已展开后，整栏任意位置一点即进入对应页面
+    // 触屏没有 hover：轻触目录直接进入；有鼠标时悬停已展开，整栏任意位置一点即进入
+    const touchLike =
+      !hoverOK ||
+      e.sourceCapabilities?.firesTouchEvents === true ||
+      window.matchMedia('(pointer: coarse)').matches;
+    if (touchLike) {
+      goTo(i);
+      return;
+    }
     if (active !== i) {
       clearLeave();
       active = i;
